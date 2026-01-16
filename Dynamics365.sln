@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dynamics365", "Dynamics365\Dynamics365.csproj", "{62EACFCE-E968-4A75-BD39-552FDA92CEE7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{62EACFCE-E968-4A75-BD39-552FDA92CEE7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62EACFCE-E968-4A75-BD39-552FDA92CEE7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62EACFCE-E968-4A75-BD39-552FDA92CEE7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62EACFCE-E968-4A75-BD39-552FDA92CEE7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54831224-3AC9-4467-B618-8058BCA7DE9A}
+	EndGlobalSection
+EndGlobal
